@@ -24,10 +24,10 @@ public class Main {
         
         Classe c = new Classe(7);
         c.aggiungiPersona(s1);
-        c.aggiungiPersona(s2);
-        c.aggiungiPersona(s3);
         c.aggiungiPersona(d1);
+        c.aggiungiPersona(s2);
         c.aggiungiPersona(d2);
+        c.aggiungiPersona(s3);
         c.aggiungiPersona(d3);
         System.out.println(c.stampaClasse());
         System.out.println(c.contaStud());

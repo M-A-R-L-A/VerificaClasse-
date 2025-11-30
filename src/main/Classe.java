@@ -53,8 +53,7 @@ public class Classe {
     
     public String stampaMaggioreSette(){
         String ris="";
-        int numS=contaStud();
-        for(int i=0; i<numS;i++){
+        for(int i=0; i<dimL;i++){
             if(persona[i] instanceof Studente){
                Studente s= (Studente) persona[i]; //Casting
                if(s.getMediaVoti()>=7.0){
@@ -82,7 +81,7 @@ public class Classe {
     public String stampaClasse() {
         String txt="";
         for(int i = 0; i<dimL; i++){
-            txt+=persona[i];
+            txt+="\n"+persona[i];
         }
         return txt;
     }

@@ -22,7 +22,7 @@ public class Docente extends Persona {
 
     @Override
     public String toString() {
-        return "Docente{" + "materiaInsegnata=" + materiaInsegnata + '}';
+        return "DOCENTE: Nome: "+nome+"  Cognome: "+cognome+"  Materia Insegnata : "+materiaInsegnata+"\n";
     }
     
     
